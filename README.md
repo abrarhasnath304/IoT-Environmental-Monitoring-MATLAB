@@ -49,6 +49,10 @@ The ESP32 also interfaces with an I2C LCD and emulated EEPROM storage.
 | DHT22 VCC | 3.3V |
 | LCD VCC | 5V |
 | Ground | GND |
+<img width="1261" height="660" alt=" Wokwi Circuit Simulation png" src="https://github.com/user-attachments/assets/bcb2f58a-317e-406a-94f2-54fd1976d784" />
+<img width="1581" height="767" alt="ThingSpeak_Dashboard" src="https://github.com/user-attachments/assets/b35c45d3-ddd9-44fc-ada9-34c72c418d72" />
+
+
 
 ## Key Features
 
@@ -98,6 +102,9 @@ Simulation parameters:
 - Number of samples: 1000
 - Frequency bin spacing: 1 Hz
 - Nyquist frequency: 500 Hz
+  
+<img width="1151" height="529" alt="FFT_Analysis" src="https://github.com/user-attachments/assets/1a077257-f962-4d83-9db5-d561d1e1735e" />
+
 
 ### 24-Hour Environmental Analysis
 
@@ -111,6 +118,9 @@ A synthetic environmental dataset is generated to demonstrate long-term trend an
 | Moving average window | 12 samples |
 | Temperature threshold | 35°C |
 | Humidity threshold | 75% |
+
+![Uploading Screenshot_17-12-2026_225747_matlab.mathworks.com.jpeg…]()
+
 
 ## Getting Started
 
